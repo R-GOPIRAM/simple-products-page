@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="activity1.css">
+    <style>
+        body{
+            
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-color: #ffffff;
+        }
+        .main {
+            display: flex;
+        
+            background-color: #938BA1;
+            margin: 20px;
+        }
+        .card {
+          
+            flex-direction:column;
+            
+            margin: 20px;
+            box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.975);
+            padding: 20px;
+            background-color: #EDF7F6;
+            margin-bottom: 20px;
+            width: 300px;
+        }
+        .div10{
+          background-color:  #938BA1;
+        }
+        h3 {
+            text-decoration: underline;
+        }
+        .card:hover {
+            box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+        }
+        .container {
+            padding: 2px 16px;
+        }
+        .div1 {
+            font-size: 13px;
+        }
+        * {
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+  <div class="div10">
+  <h1>Grocery Store</h1>
+        <p>This store contains Snacks items</p>
+        <hr>
+      </div>
+    <div class="main">
+        
+        <div class="card">
+            <img style="width: 100%;" src="images/product1.webp" alt="PARLE Monaco Classic">
+            <div class="container">
+                <h3>PARLE</h3>
+                <p>PARLE Monaco Classic, 700 g</p>
+                <p><b>Price: ₹96</b></p>
+                <div class="div1">
+                    <h2>About the Product</h2>
+                </div>
+                <p>Monaco Classic Regular Biscuits by Parle is a salty and crispy snack. It is a light and crunchy biscuit sprinkled with salt which can be enjoyed during tea time or as a snack. Monaco brings a namkeen twist to the regular sweet biscuit world. It is also available in classic salted, pizza, Piri Piri and jeera flavours. Benefits:</p>
+                <ul>
+                    <li>Parle Biscuits - A light and crunchy biscuit sprinkled with salt, Monaco includes a namkeen twist to sweet dominated biscuit world.</li>
+                    <li>It is the ideal namkeen twist you can include to your ordinary boring instants.</li>
+                    <li>It can be had at all times of the day and with everything else.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img style="width: 100%;" src="images/1213493_3-britannia-gobbles-fruity-fun-cake.jpeg" alt="Britannia Gobbles Fruity Fun Cake">
+            <div class="container">
+                <h3>Britannia</h3>
+                <p>Britannia Gobbles Fruity Fun Cake, 115g, 2x110 g Multipack</p>
+                <p><b>Price: ₹53</b></p>
+                <div class="div1">
+                    <h2>About the Product</h2>
+                </div>
+                <p>Spicy and crunchy, Tasties Namkeen - Aloo Bhujia, is a perfect savoury snack. Serve at breakfast or as a tea-time snack, this tangy, crunchy bhujia is absolutely scrumptious. Get ready to take on a journey of flavour and crunchiness with this packet of Aloo Bhujia that'll soon become your favourite. Made to set your tastebuds on fire, this snack is perfect to impress everyone at your next house party. You can also explore the full range of Tasties Namkeen Khakhra consisting of multigrain, moong, whole wheat and millets that are roasted to perfection.</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <img style="width: 100%;" src="images/1209788_2-tasties-namkeen-aloo-bhujia.jpeg" alt="Tasties Aloo Bhujia">
+            <div class="container">
+                <h3>Tasties</h3>
+                <p>Tasties Aloo Bhujia, 3x150 g Namkeen+</p>
+                <p><b>Price: ₹111</b></p>
+            </div>
+            <div class="div1">
+                <h2>About the Product</h2>
+            </div>
+            <p>Britannia Fruit Cake has soft and delicious cake slices with the goodness of little fruit bits, milk and eggs. With the best all-natural ingredients, each bite gives a mouth-watering flavour. Britannia Cakes have soft spongy and fluffy slices that deliciously melt in your mouth. Believing in delivering fresh and healthy products, Britannia India manufactures some of India's favourite cakes.:</p>
+            <ul>
+                <li>Authentic taste</li>
+                <li>Crisp & crunchy</li>
+            </ul>
+        </div>
+        <div class="card">
+            <img style="width: 100%;" src="images/40219149_4-bingo-original-style-potato-chips-salt-sprinkled.webp" alt="Tasties Aloo Bhujia">
+            <div class="container">
+                <h3>Bingo!</h3>
+                <p>Bingo! Potato Chips - Original Style, Salt Sprinkled, 90 g</p>
+                <p><b>Price: ₹37</b></p>
+            </div>
+            <div class="div1">
+                <h2>About the Product</h2>
+            </div>
+            <p>BWhoever looked at the potato in the ground and decided to eat it, was a true visionary. Because if it werenâ€™t for him/ her, centuries later we wouldnâ€™t have had the brilliant idea of making crispy potato chips! Tear open a pack of Bingo! Original Style Salt Sprinkled and enjoy some yummy, salted chips. Salted potato chips have been a part of our lives since we were kids; even our birthday parties were incomplete without them! So, Bingo! brings you your happy childhood in the form of Bingo! Original Style Salt Sprinkled. Flat-cut potato chips which are made from handpicked golden quality potatoes are sliced thinly to give you chips lighter than air. These chips are then cooked carefully to give you the right amount of crunchiness and then sprinkled evenly with salt. No loud explosive flavours, just the perfect amount of salt to lighten up your mood and to remind you of sunsets by the beach.</p>
+        </div>
+    </div>
+</body>
+</html>
+
+<script>
+    fetch("http://localhost:3000/", {
+        method: "GET",
+        mode: "cors"
+    })
+    .then((res) => res.json())
+    .then((data) => console.log(data))
+    .catch((err) => console.log(err));
+</script>
